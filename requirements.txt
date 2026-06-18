@@ -1,0 +1,6 @@
+# Ranking workflows (root *.py + agent_eval.py)
+openai>=1.40
+
+# Dataset construction (data/03_build_category_2023.py, data/04_random_sample.py)
+numpy>=1.24
+pandas>=2.0

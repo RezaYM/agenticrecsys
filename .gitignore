@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# Raw Amazon-2023 dumps downloaded by data/03_build_category_2023.py
+data/raw_data/
+
+# Full per-category datasets rebuilt from raw (kept out of git; only the
+# 100-user samples under data/processed_data_sample/ are versioned)
+data/processed_data/
+
+# Experiment outputs written by the pipelines / run_experiments.py
+data/results/
+*.log
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
